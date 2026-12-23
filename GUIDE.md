@@ -109,9 +109,9 @@ The ones in use live in `tailwind.config.js` under `brand`; don't retype hex val
 
 | Role | Tailwind | Used for |
 |---|---|---|
-| **Primary action** | `bg-brand hover:bg-brand-dark` (`#00ADEF`) | Filled primary buttons — the `Button` default variant already does this |
+| **Primary action** | `bg-brand text-brand-navy hover:bg-sky-400` (`#00ADEF`) | Filled primary buttons, in light and dark mode. Never white text on brand blue: it's too faint to read (2.55:1) |
 | **Primary / accent** | `sky` (600/400 text, 50/900 soft bg, 500 ring) | Links, selected state, focus, "in progress", info |
-| Brand navy | `brand-navy` (`#002F5E`) | Brand headers only — the top nav bar is `bg-brand-navy` in light mode and `dark:bg-gray-950` in dark mode, with `hover:bg-white/10 dark:hover:bg-gray-900` controls |
+| Brand navy | `brand-navy` (`#002F5E`) | Brand headers, and text and icons on primary buttons — the top nav bar is `bg-brand-navy` in light mode and `dark:bg-gray-950` in dark mode, with `hover:bg-white/10 dark:hover:bg-gray-900` controls |
 | Store magenta | `wand-magenta` (600 light / 400 dark, the same scale as Studio) | Store-level icons only (see Location levels) |
 | Neutrals | `gray` | Surfaces, borders, body text |
 | Success | `emerald` | Synced, done, complete, "New" |
