@@ -1,0 +1,70 @@
+# What to review
+
+This draft joins the guides in `OpHub_Playground` and Studio beta. No app has changed. When it's
+approved, this `review/` folder goes away.
+
+1. Read [GUIDE.md](../GUIDE.md). Parts marked **New** are proposals.
+2. Settle the decisions below.
+3. Check the split at the end.
+
+## Decisions
+
+Where the apps disagree, the draft uses the suggestion until you decide.
+
+| # | Question | Now | In the draft |
+|---|---|---|---|
+| 1 | Brand blue | OpHub `#00ADEF`, Studio `#00ADF0` | `#00ADEF`: OpHub's guide cites the WAND stylesheet |
+| 2 | Brand navy | OpHub `#002F5E`, Studio `#002E5E` | `#002F5E`, same reason |
+| 3 | Breakfast color | OpHub coffee, Studio amber | Coffee, approved 2026-12-12 because amber reads as a warning |
+| 4 | Main button text | White on brand blue: 2.55:1, WCAG AA needs 4.5:1 | **Not settled.** Options below |
+| 5 | Button height | 40 px in the OpHub playground, 36 px in both betas | **Not settled.** 48 px touch targets are the goal |
+| 6 | Saving several changes | OpHub: Save button with a menu. Studio: a bar at the bottom with Discard and Save | Both are in. Suggest one: OpHub's button, inside Studio's bar on settings pages |
+| 7 | Date filters | OpHub: this week's seven days. Studio: any date or range | Each app keeps its own |
+
+### 4. Main button text
+
+| Option | Contrast | On hover (`brand-dark`, `#0088BD`) |
+|---|---|---|
+| White on brand blue (today) | 2.55:1, fails | 4.00:1, fails |
+| **Navy on brand blue (suggested)** | 5.24:1, passes | 3.35:1, fails: hover needs a lighter blue |
+| White on `sky-700` | 5.93:1, passes | Needs a darker step |
+
+Navy text keeps the button in the brand color. The rule in GUIDE.md still describes today's button.
+
+## Where today's apps would miss the new accessibility rules
+
+Measured from the colors in the guide and the OpHub playground's code. This isn't a full audit.
+
+| What | Result | Needs |
+|---|---|---|
+| Links in `sky-600` on white | 4.10:1 | 4.5:1; `sky-700` gives 5.93:1 |
+| Focus ring `sky-500` on white | 2.77:1 | 3:1; `sky-600` gives 4.10:1 |
+| Reordering items on a label page | I found only dragging | Move up and Move down as well |
+
+If you approve the rules, these become fixes in each app. They don't have to happen at once.
+
+## The split
+
+| Section | Goes to |
+|---|---|
+| Rules for AI, stack, components, color, shape, icons, motion | Shared |
+| App frame, layers, location navigation | Shared |
+| Filters, bookmark nav, compact rows, item sheet, last opened | Shared |
+| Saving changes, one save bar (from Studio) | Shared |
+| Cut-off text, IDs with a copy button, weeks and days, writing | Shared |
+| Daypart colors, location level icons | Shared |
+| Big lists open on a summary | OpHub: about Products, and still marked pending approval |
+| User guide | OpHub for now; could be shared when Studio has one |
+| Editing a product, products and variants | OpHub. Studio will need parts of it once it has products |
+| Site settings, retail labels, adding to several labels, grid card, label edits | OpHub |
+| Module menu row, Beta tag, date ranges | Studio |
+
+OpHub's rules are in [ophub-rules.md](ophub-rules.md), word for word. Studio's are in
+[studio-rules.md](studio-rules.md).
+
+## After approval
+
+1. Each app keeps a synced copy of `GUIDE.md`, and its checks fail when the copy is edited there or
+   falls behind. `ophub_beta` already does this with the playground.
+2. OpHub's own rules stay in the playground's `CLAUDE.md`; Studio's stay in Studio's.
+3. Changes to a shared rule are made here, once.
