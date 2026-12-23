@@ -1,4 +1,4 @@
-# Studio rules that would stay with Studio
+# Studio's own rules
 
 Studio's project notes also stay where they are. They aren't part of the style guide, and its repo is
 private, so they aren't copied here.

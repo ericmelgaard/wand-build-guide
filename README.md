@@ -2,5 +2,6 @@
 
 One build guide for every WAND Digital application: how it behaves, looks and is put together.
 
-**Status: draft.** No app uses this yet. Each app follows the guide in its own repo until this one is
-approved.
+- **[GUIDE.md](GUIDE.md):** the shared guide. Change shared rules here, and only here.
+- **App-only rules** stay in each app's `CLAUDE.md`.
+- **[rollout/](rollout/README.md):** which apps use the guide so far, and what's left.

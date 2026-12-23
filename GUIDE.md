@@ -1,16 +1,13 @@
 # WAND Digital application build guide
 
-> **Draft, not in use yet.** Every app still follows its own copy until Eric approves this one.
-> Parts marked **New** are proposals; the rest is moved from the apps' guides.
-> The split and the open decisions are in [review/decisions.md](review/decisions.md).
-
 How WAND Digital applications look, behave and are built. The goal is that new screens look like
 they were always part of the app. **When in doubt, find the closest existing component and copy
-its patterns.** Rules for one app only stay in that app's `CLAUDE.md`.
+its patterns.** Rules for one app only stay in that app's `CLAUDE.md`. Change this
+guide in `wand-build-guide`, never in an app's copy.
 
 File names below are in `OpHub_Playground` unless another app is named.
 
-## How the layers fit together (New)
+## How the layers fit together
 
 | Layer | Decides |
 |---|---|
@@ -32,7 +29,8 @@ Design never decides the look: that's Tailwind, shadcn/ui and WAND's brand.
   UI, or ask.
 - **Ask before deviating.** If something new is needed (a color, component, pattern, or term),
   stop and propose it with a reason. Don't just add it.
-- When a deviation is approved, add it to this guide so it becomes the standard.
+- When a deviation is approved, add it to this guide so it becomes the standard. A rule for one app
+  goes in that app's `CLAUDE.md` instead.
 
 Stack: React + TypeScript + Vite, Tailwind CSS, shadcn/ui (`src/components/ui/`), Lucide icons,
 Tiptap v2 for rich text (approved 2026-11-04). Do not add other UI kits, icon sets, or CSS frameworks.
@@ -43,7 +41,7 @@ the source of truth is `MENU_PLATFORM_DESIGN.md` in the public repo
 this repo (`../menu-platform-spec`) or read it with `gh`. Read its "Using this document" section first;
 UI that shows schedules, weeks or item states must match its §15 and the `R-UI-*` requirements.
 
-## 1. Material Design: how it behaves (New)
+## 1. Material Design: how it behaves
 Use [Material Design 3](https://m3.material.io) as a way of thinking, not a component library. Don't
 add Material UI, its icons, its fonts, ripples or its colors. Take these from it:
 - **Every action gets a response** right away: pressed, loading, done or failed. Anything that takes
@@ -76,7 +74,7 @@ Tablet rules belong to OpHub. Don't carry them into Studio or admin tools.
 - Logos live in `public/` (`wand-level.webp` mark, `wand-digital-41-years-and-counting_(1).png`).
   Don't recreate, recolor, or stretch them.
 
-**One icon per action (New).** These are the ones the apps already use most. Don't use another icon
+**One icon per action.** These are the ones the apps already use most. Don't use another icon
 for the same action, or one of these for something else.
 
 | Action or meaning | Icon | Action or meaning | Icon |
@@ -437,7 +435,7 @@ shows a green check for a moment and never opens the card or row it sits in.
 - Short, plain labels in sentence case ("Add items", not "Add Items To Page").
 - Status text says what's happening and what's next ("Waiting · label is full").
 
-## 6. Accessibility: WCAG 2.2 AA (New)
+## 6. Accessibility: WCAG 2.2 AA
 Every screen meets [WCAG 2.2](https://www.w3.org/TR/WCAG22/) level AA, in light and dark mode. The
 number is the success criterion.
 - **Contrast:** text 4.5:1, or 3:1 when it's 24 px or larger, or 18.66 px or larger and bold (1.4.3).
@@ -460,7 +458,7 @@ number is the success criterion.
   for things that need it, like a week grid (1.4.10).
 - **Reduced motion** is respected. WCAG asks for it at AAA (2.3.3); WAND requires it.
 
-## Before you call a screen done (New)
+## Before you call a screen done
 - Light and dark mode, at the size the app is made for (OpHub: tablet; Studio and admin: desktop),
   then once at phone width.
 - Every action done once with only the keyboard, and in OpHub once by touch.
