@@ -4,18 +4,18 @@ This draft joins the guides in `OpHub_Playground` and Studio beta. No app has ch
 approved, this `review/` folder goes away.
 
 1. Read [GUIDE.md](../GUIDE.md). Parts marked **New** are proposals.
-2. Settle the decisions below.
+2. Look over the decisions below.
 3. Check the split at the end.
 
 ## Decisions
 
-Where the apps disagree, the draft uses the suggestion until you decide.
+All settled except 7, where the draft keeps today's behavior.
 
 | # | Question | Now | In the draft |
 |---|---|---|---|
-| 1 | Brand blue | OpHub `#00ADEF`, Studio `#00ADF0` | `#00ADEF`: OpHub's guide cites the WAND stylesheet |
-| 2 | Brand navy | OpHub `#002F5E`, Studio `#002E5E` | `#002F5E`, same reason |
-| 3 | Breakfast color | OpHub coffee, Studio amber | Coffee, approved 2026-12-12 because amber reads as a warning |
+| 1 | Brand blue | OpHub `#00ADEF`, Studio `#00ADF0` | **Settled (Eric, 2026-12-23):** `#00ADEF`, from the WAND stylesheet |
+| 2 | Brand navy | OpHub `#002F5E`, Studio `#002E5E` | **Settled:** `#002F5E`, same reason |
+| 3 | Breakfast color | OpHub coffee, Studio amber | **Settled:** coffee; amber reads as a warning |
 | 4 | Main button text | White on brand blue: 2.55:1, WCAG AA needs 4.5:1 | **Settled (Eric, 2026-12-23):** navy on brand blue, 5.24:1. On hover the blue lightens to `sky-400`, 6.25:1 |
 | 5 | Button height | 40 px in the OpHub playground, 36 px in both betas | **Tablet sizes are OpHub only (Eric, 2026-12-23).** **Settled:** OpHub's main buttons and touch targets are 48 px; Studio and admin stay at 36 px |
 | 6 | Saving several changes | OpHub: Save button with a menu. Studio: a bar at the bottom with Discard and Save | **Settled (Eric, 2026-12-23):** on settings pages, OpHub's button inside Studio's bar. Labels and products keep it in the header |
@@ -23,7 +23,7 @@ Where the apps disagree, the draft uses the suggestion until you decide.
 
 ## Where today's apps would miss the new rules
 
-Measured from the colors in the guide and the OpHub playground's code. This isn't a full audit.
+GUIDE.md already has the new values. Measured from the colors in the apps' own guides and the OpHub playground's code. This isn't a full audit.
 
 | What | Result | Needs |
 |---|---|---|
@@ -34,6 +34,7 @@ Measured from the colors in the guide and the OpHub playground's code. This isn'
 | Info buttons in Studio, white on `sky-500` | 2.77:1 | 4.5:1; use the main button's colors |
 | OpHub button height | 40 px playground, 36 px beta | 48 px (`h-12`) |
 | Save on settings pages | OpHub: in the header. Studio: its own Discard and Save | The Save button in a bottom bar |
+| Breakfast in Studio | Amber | Coffee |
 | Reordering items on a label page | I found only dragging | Move up and Move down as well |
 
 If you approve the rules, these become fixes in each app. They don't have to happen at once.

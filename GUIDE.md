@@ -110,13 +110,13 @@ The ones in use live in `tailwind.config.js` under `brand`; don't retype hex val
 | Role | Tailwind | Used for |
 |---|---|---|
 | **Primary action** | `bg-brand text-brand-navy hover:bg-sky-400` (`#00ADEF`) | Filled primary buttons, in light and dark mode. Never white text on brand blue: it's too faint to read (2.55:1) |
-| **Primary / accent** | `sky` (600/400 text, 50/900 soft bg, 500 ring) | Links, selected state, focus, "in progress", info |
+| **Primary / accent** | `sky` (text 700, dark 400; soft bg 50, dark 900; focus ring 600, dark 400) | Links, selected state, focus, "in progress", info |
 | Brand navy | `brand-navy` (`#002F5E`) | Brand headers, and text and icons on primary buttons — the top nav bar is `bg-brand-navy` in light mode and `dark:bg-gray-950` in dark mode, with `hover:bg-white/10 dark:hover:bg-gray-900` controls |
 | Store magenta | `wand-magenta` (600 light / 400 dark, the same scale as Studio) | Store-level icons only (see Location levels) |
 | Neutrals | `gray` | Surfaces, borders, body text |
 | Success | `emerald` | Synced, done, complete, "New" |
 | Warning | `amber` | Pending, partial, substitution, "Updated", needs attention |
-| Error / destructive | `red` | Failed, delete, errors |
+| Error / destructive | `red` | Failed, delete, errors. Delete buttons are white on `red-600` |
 | Auto Fill | `teal` | System-generated / auto-filled content only |
 
 **Dayparts** (category colors — only on daypart chips, bars, and labels):
@@ -266,7 +266,7 @@ and `shell/LocationNavigator.tsx`; OpHub playground: the dropdown in `Navigation
 - **Colors, the same in both tools:** the current location (only it, not its parents) gets the
   light sky style, never a solid fill or a colored border: `bg-sky-50 dark:bg-sky-900/30`, name
   `text-sky-700 dark:text-sky-400`, level icon in its own color. Links ("Go to <parent>",
-  "Return to WAND", breadcrumb, **Go**) are `text-sky-600 dark:text-sky-400`.
+  "Return to WAND", breadcrumb, **Go**) are `text-sky-700 dark:text-sky-400`.
 - **Window look, the same in both tools:** panel `bg-white dark:bg-gray-800` (`shadow-xl`);
   header strips and expanded sections `bg-gray-50 dark:bg-gray-900/40`; cards inside them
   `bg-white dark:bg-gray-800`; hovers `hover:bg-gray-50 dark:hover:bg-gray-700`; search and
@@ -278,7 +278,7 @@ and `shell/LocationNavigator.tsx`; OpHub playground: the dropdown in `Navigation
 Reference: `src/components/FilterSidebar.tsx` (Products page), opened from the toolbar in
 `src/components/MenuFilters.tsx`. Every list or grid that needs filtering uses this pattern.
 - **Trigger:** an outline `Button` labeled "Filters" in the toolbar, with
-  `PanelLeftOpen` / `PanelLeftClose` icons. Show a `sky-500` count pill when filters are active,
+  `PanelLeftOpen` / `PanelLeftClose` icons. Show a `sky-500` count pill with `brand-navy` text when filters are active,
   and a sky selected state while the panel is open.
 - **Panel:** docks on the left beside the content (`flex gap-6`, content `flex-1 min-w-0`), so
   results update live while it's open. Width `w-80` (`md:w-72 lg:w-80`); it collapses to `w-0`.
