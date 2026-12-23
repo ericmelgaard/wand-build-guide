@@ -47,12 +47,12 @@ UI that shows schedules, weeks or item states must match its §15 and the `R-UI-
 Use [Material Design 3](https://m3.material.io) as a way of thinking, not a component library. Don't
 add Material UI, its icons, its fonts, ripples or its colors. Take these from it:
 - **Every action gets a response** right away: pressed, loading, done or failed. Anything that takes
-  a moment shows progress where the person tapped.
+  a moment shows progress where the person clicked or tapped.
 - **Every control has its states:** default, hover, focus, pressed, selected, disabled, and error
   where it applies. They look the same on every screen.
 - **One main action per screen or panel.** It's the filled button; the rest are outline or ghost.
-- **Touch first.** Nothing needs hover. Targets are 48 by 48 px where the layout allows, counting the
-  space around a small icon. On tablet screens this is the default, not the exception.
+- **Size controls for the device the app is made for** (table below). Nothing important needs hover in
+  any app.
 - **Dialogs interrupt, so use them only for a decision.** Details open in a sheet, choices in a menu,
   results in a short message. Confirm before losing work or removing several things at once.
 - **Layers mean something.** What's on top is what you're working on. Use the layer order in "Layers"
@@ -62,6 +62,13 @@ add Material UI, its icons, its fonts, ripples or its colors. Take these from it
 - **Prevent mistakes before reporting them,** and let people undo where it's possible.
 
 When a WAND rule already covers it, the WAND rule is the answer.
+
+| App | Made for | Control size |
+|---|---|---|
+| OpHub | Tablets, by touch | 48 by 48 px targets; OpHub's own rules have the details |
+| Studio, admin tools | Desktop, by mouse and keyboard | Standard button 36 px high (`h-9`) |
+
+Tablet rules belong to OpHub. Don't carry them into Studio or admin tools.
 
 ## 2. Lucide: how actions are shown
 - Icons: `lucide-react` only. Default `h-4 w-4` inline, `h-5 w-5` in buttons/headers.
@@ -438,7 +445,7 @@ number is the success criterion.
   visible (2.4.7) and never hidden under the header or a sticky bar (2.4.11).
 - **Dragging always has another way,** like Move up and Move down (2.5.7).
 - **Targets** are never under 24 by 24 px, or have the space around them to make up for it (2.5.8).
-  Aim for Material's 48.
+  This is the floor for every app; OpHub's touch targets are larger.
 - **Names:** every control has a name a screen reader can say. An icon-only button has an
   `aria-label` that says what it does and to what: "Remove Apple", not "Remove" (4.1.2).
 - **Forms:** every field has a label that stays visible (3.3.2). Errors say in words what's wrong and
@@ -452,7 +459,8 @@ number is the success criterion.
 - **Reduced motion** is respected. WCAG asks for it at AAA (2.3.3); WAND requires it.
 
 ## Before you call a screen done (New)
-- Light and dark mode, at phone, tablet and desktop width.
-- Every action done once by touch and once with only the keyboard.
+- Light and dark mode, at the size the app is made for (OpHub: tablet; Studio and admin: desktop),
+  then once at phone width.
+- Every action done once with only the keyboard, and in OpHub once by touch.
 - Loading, empty, error and full states, not only the normal one.
 - Contrast measured for any new color pair.

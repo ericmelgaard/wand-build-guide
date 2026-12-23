@@ -1,7 +1,16 @@
 # OpHub rules that would stay with OpHub
 
-Moved word for word from `OpHub_Playground/CLAUDE.md` (`a74496f44f`). They'd stay in that file, below a
+Moved word for word from `OpHub_Playground/CLAUDE.md` (`a74496f44f`), except **Made for tablets**, which
+is new. They'd stay in that file, below a
 link to the shared guide, and keep syncing to `ophub_beta`.
+
+## Made for tablets (New)
+OpHub is used by touch, on a tablet, in a store. Studio and admin tools aren't, so this is only here.
+- Design and check every screen at tablet size first, then desktop and phone.
+- Touch targets are 48 by 48 px, counting the space around a small icon (Material Design's size).
+- Main buttons are 48 px high (`h-12`).
+- Leave room between targets, most of all beside Remove and other actions that lose work.
+- Nothing needs hover, a right-click or a keyboard shortcut.
 
 ## Filters → Day
 **Day** is this week only: seven Mon–Sun chips with the date, multi-select, today outlined in sky (no
