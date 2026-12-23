@@ -4,9 +4,9 @@
 
 | App | Uses the guide | Screens updated |
 |---|---|---|
-| `OpHub_Playground` (first) | Not yet | Not yet |
-| `ophub_beta` | Not yet | Not yet |
-| `studio_beta` | Not yet | Not yet |
+| `OpHub_Playground` (first) | Yes, 2026-12-23 | Yes |
+| `ophub_beta` | Yes, 2026-12-23. Copied from the playground | Yes. Move up and Move down come with its label page |
+| `studio_beta` | Yes, 2026-12-23 | Yes |
 | `Studio_Playground` | Not yet | Not yet |
 | `device-management` | When its web app starts | |
 
