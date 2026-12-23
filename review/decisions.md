@@ -17,7 +17,7 @@ Where the apps disagree, the draft uses the suggestion until you decide.
 | 2 | Brand navy | OpHub `#002F5E`, Studio `#002E5E` | `#002F5E`, same reason |
 | 3 | Breakfast color | OpHub coffee, Studio amber | Coffee, approved 2026-12-12 because amber reads as a warning |
 | 4 | Main button text | White on brand blue: 2.55:1, WCAG AA needs 4.5:1 | **Not settled.** Options below |
-| 5 | Button height | 40 px in the OpHub playground, 36 px in both betas | **Tablet sizes are OpHub only (Eric, 2026-12-23).** OpHub 48 px touch targets; Studio and admin stay at 36 px. Is 48 px right for OpHub's main buttons too? |
+| 5 | Button height | 40 px in the OpHub playground, 36 px in both betas | **Tablet sizes are OpHub only (Eric, 2026-12-23).** **Settled:** OpHub's main buttons and touch targets are 48 px; Studio and admin stay at 36 px |
 | 6 | Saving several changes | OpHub: Save button with a menu. Studio: a bar at the bottom with Discard and Save | Both are in. Suggest one: OpHub's button, inside Studio's bar on settings pages |
 | 7 | Date filters | OpHub: this week's seven days. Studio: any date or range | Each app keeps its own |
 
@@ -39,7 +39,7 @@ Measured from the colors in the guide and the OpHub playground's code. This isn'
 |---|---|---|
 | Links in `sky-600` on white | 4.10:1 | 4.5:1; `sky-700` gives 5.93:1 |
 | Focus ring `sky-500` on white | 2.77:1 | 3:1; `sky-600` gives 4.10:1 |
-| OpHub button height | 40 px playground, 36 px beta | 48 px, if you agree |
+| OpHub button height | 40 px playground, 36 px beta | 48 px (`h-12`) |
 | Reordering items on a label page | I found only dragging | Move up and Move down as well |
 
 If you approve the rules, these become fixes in each app. They don't have to happen at once.
