@@ -1,7 +1,7 @@
 # OpHub rules that would stay with OpHub
 
 Moved word for word from `OpHub_Playground/CLAUDE.md` (`a74496f44f`), except **Made for tablets**, which
-is new. They'd stay in that file, below a
+is new, and where Site settings has its Save button. They'd stay in that file, below a
 link to the shared guide, and keep syncing to `ophub_beta`.
 
 ## Made for tablets (New)
@@ -92,7 +92,8 @@ Reference: `src/components/ProductEditPage.tsx` (Edit in the product sheet, and 
 ## Site settings (approved 2026-11-17)
 Reference: `src/components/SiteSettingsPage.tsx`, settings in `src/lib/siteSettings.ts`.
 - Opened from **Site settings** in the side panel's footer or the header's gear menu. Full screen, back
-  arrow + "Site settings" title, `SaveButton` in the header; one card per setting.
+  arrow + "Site settings" title, `SaveButton` in the bottom bar (was the header until 2026-12-23); one
+  card per setting.
 - Stored per site in `site_settings` (jsonb). Add a setting to `SiteSettings` with a default in
   `DEFAULT_SITE_SETTINGS` — no migration. Read it anywhere with `useSiteSettings()`; the site is
   `SITE_ID` ('default') until location selection is wired in.

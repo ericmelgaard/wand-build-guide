@@ -357,8 +357,8 @@ opened last, so people can find their place when they come back.
 
 ### Saving changes → one apply button
 Component: `SaveButton` (`src/components/SaveButton.tsx`). Every place that saves edits uses it,
-not a hand-built button: the label header, the pending changes bar, and the product form
-(`block` for a sheet footer: full width, `h-11`). The chevron opens the side actions:
+not a hand-built button: the label header, the pending changes bar, settings pages, and the product
+form (`block` for a sheet footer: full width, `h-11`, or `h-12` in OpHub). The chevron opens the side actions:
 Save, Review changes (when there's a list), Discard changes.
 - **Off until something changes.** Save stays visible but disabled with no changes ("No changes
   to save" tooltip), on the label header too. Changing a value back to what it was counts as no change.
@@ -369,18 +369,20 @@ Save, Review changes (when there's a list), Discard changes.
   was there; doesn't leave the screen). Cancel / close is separate and leaves.
 - **Wording:** always **Save** (labels and forms alike); creating says
   **Create product** (no split, nothing to discard). Never say how a change is delivered
-  ("Send now", "nightly", "tonight") — see below (decided 2026-11-15).
+  ("Send now", "nightly", "tonight") (decided 2026-11-15).
 - **Coming:** saving changes for a future date ("Save on a date…"). It will be another item in
   this menu; not built yet — design it with the label pending changes when it's needed.
 
-### Editing settings → one save bar
-From Studio. A page where
-people change several values and check them in a preview collects the changes instead of saving
-each one.
+### Editing settings → Save button in a bottom bar (every app, 2026-12-23)
+A page where people change several values, often checking them in a preview, collects the changes
+instead of saving each one. OpHub's `SaveButton` sits in Studio's bottom bar.
 - Inputs are always editable (no "Edit" step); a changed value gets an amber "Unsaved" badge and
   "Undo change".
-- A sticky bar at the bottom: "N unsaved changes · Discard · Save" (`Button` default for Save).
-  Errors stay in the bar, by setting.
+- A sticky bar at the bottom, always there: errors on the left, by setting, and the `SaveButton` on the
+  right. The button has the count, and Review changes and Discard changes are in its menu, so the bar
+  has no separate Discard.
+- The bar never covers the last setting or the field being edited. Leave room under the content.
+- Pages for one item, like an open label or a product, keep the `SaveButton` in their header.
 - Lists edit one item at a time (detail beside or in place of the list, "Add …" at the end); no
   "Edit list" or "Remove list".
 - Ask before leaving the page with unsaved changes.

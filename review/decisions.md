@@ -18,7 +18,7 @@ Where the apps disagree, the draft uses the suggestion until you decide.
 | 3 | Breakfast color | OpHub coffee, Studio amber | Coffee, approved 2026-12-12 because amber reads as a warning |
 | 4 | Main button text | White on brand blue: 2.55:1, WCAG AA needs 4.5:1 | **Settled (Eric, 2026-12-23):** navy on brand blue, 5.24:1. On hover the blue lightens to `sky-400`, 6.25:1 |
 | 5 | Button height | 40 px in the OpHub playground, 36 px in both betas | **Tablet sizes are OpHub only (Eric, 2026-12-23).** **Settled:** OpHub's main buttons and touch targets are 48 px; Studio and admin stay at 36 px |
-| 6 | Saving several changes | OpHub: Save button with a menu. Studio: a bar at the bottom with Discard and Save | Both are in. Suggest one: OpHub's button, inside Studio's bar on settings pages |
+| 6 | Saving several changes | OpHub: Save button with a menu. Studio: a bar at the bottom with Discard and Save | **Settled (Eric, 2026-12-23):** on settings pages, OpHub's button inside Studio's bar. Labels and products keep it in the header |
 | 7 | Date filters | OpHub: this week's seven days. Studio: any date or range | Each app keeps its own |
 
 ## Where today's apps would miss the new rules
@@ -33,6 +33,7 @@ Measured from the colors in the guide and the OpHub playground's code. This isn'
 | Delete buttons, white on `red-500` | 3.76:1 | 4.5:1; `red-600` gives 4.83:1 |
 | Info buttons in Studio, white on `sky-500` | 2.77:1 | 4.5:1; use the main button's colors |
 | OpHub button height | 40 px playground, 36 px beta | 48 px (`h-12`) |
+| Save on settings pages | OpHub: in the header. Studio: its own Discard and Save | The Save button in a bottom bar |
 | Reordering items on a label page | I found only dragging | Move up and Move down as well |
 
 If you approve the rules, these become fixes in each app. They don't have to happen at once.
