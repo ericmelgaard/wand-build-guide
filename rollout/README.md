@@ -16,6 +16,10 @@ Eric okays each app before it changes. For each one:
    [studio-rules.md](studio-rules.md), plus its project notes.
 3. Update its screens from the list below.
 
+**Button colors (Decision 8, 2026-12-25):** to do in `OpHub_Playground`, then `ophub_beta`, then
+`studio_beta`. Add `action: '#1f78b8'` and `'action-dark': '#1b6ca6'` under `brand` in
+`tailwind.config.js`, and the `open` variant to `Button`.
+
 ## What the screens need
 
 Measured from the colors in the apps' own guides and the OpHub playground's code. This isn't a full
@@ -25,7 +29,7 @@ audit.
 |---|---|---|
 | Links in `sky-600` on white | 4.10:1 | 4.5:1; `sky-700` gives 5.93:1 |
 | Focus ring `sky-500` on white | 2.77:1 | 3:1; `sky-600` gives 4.10:1 |
-| Main buttons, every app | White text, 2.55:1 | Navy text, 5.24:1 |
+| Main buttons, every app | White on brand blue, 2.55:1; then navy on brand blue, 5.24:1 | White on `#1F78B8`, 4.73:1 (see Decision 8) |
 | Delete buttons, white on `red-500` | 3.76:1 | 4.5:1; `red-600` gives 4.83:1 |
 | Info buttons in Studio, white on `sky-500` | 2.77:1 | 4.5:1; use the main button's colors |
 | OpHub button height | 40 px playground, 36 px beta | 48 px (`h-12`) |
@@ -40,10 +44,11 @@ audit.
 | 1 | Brand blue | OpHub `#00ADEF`, Studio `#00ADF0` | **Settled (Eric, 2026-12-23):** `#00ADEF`, from the WAND stylesheet |
 | 2 | Brand navy | OpHub `#002F5E`, Studio `#002E5E` | **Settled:** `#002F5E`, same reason |
 | 3 | Breakfast color | OpHub coffee, Studio amber | **Settled:** coffee; amber reads as a warning |
-| 4 | Main button text | White on brand blue: 2.55:1, WCAG AA needs 4.5:1 | **Settled (Eric, 2026-12-23):** navy on brand blue, 5.24:1. On hover the blue lightens to `sky-400`, 6.25:1 |
+| 4 | Main button text | White on brand blue: 2.55:1, WCAG AA needs 4.5:1 | **Settled (Eric, 2026-12-23):** navy on brand blue, 5.24:1. Replaced by 8 |
 | 5 | Button height | 40 px in the OpHub playground, 36 px in both betas | **Tablet sizes are OpHub only (Eric, 2026-12-23).** **Settled:** OpHub's main buttons and touch targets are 48 px; Studio and admin stay at 36 px |
 | 6 | Saving several changes | OpHub: Save button with a menu. Studio: a bar at the bottom with Discard and Save | **Settled (Eric, 2026-12-23):** on settings pages, OpHub's button inside Studio's bar. Labels and products keep it in the header |
 | 7 | Date filters | OpHub: this week's seven days. Studio: any date or range | Each app keeps its own |
+| 8 | Button colors | Navy on brand blue for every main button: readable, but drab | **Settled (Eric, 2026-12-25):** filled `#1F78B8` with white text saves or finishes; a brand blue outline opens or starts something. Save stays filled in dark mode |
 
 ## The split
 
