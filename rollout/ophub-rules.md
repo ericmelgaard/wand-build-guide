@@ -80,8 +80,8 @@ Reference: `src/components/ProductEditPage.tsx` (Edit in the product sheet, and 
 - One card per section (`rounded-xl`, icon + sentence-case title), in this order: Basics, Dayparts,
   Images, Served at, Ingredients, Dietary and nutrition, Schedule, Customizations, Menu source.
   Sections not built yet show an amber **Not built yet** tag and one line on what goes there.
-- **Schedule** is view only and uses the Smart Labels → Schedule week tiles (Default Week, then a
-  scrollable strip with the Default / Override / Recurring bars). Rows are daypart + station, days
+- **Schedule** is view only and uses the Smart Labels → Schedule week tiles (Core Menu, then a
+  scrollable strip with the Core / Override / Recurring bars). Rows are daypart + station, days
   drawn like the product day strip; weeks the source hasn't sent yet are dashed.
 - **Menu source** names the product's API and its item ID ("Webtrition · MRN 13404.3"), with a
   Field / {source} / Here table and **Use source** on local values.
@@ -359,7 +359,7 @@ Edits on a label page are **pending changes** until applied; nothing is written 
   The exception: an item turned Off while you're on that day stays in the page list, struck through, so it can
   be undone (until the day or daypart changes). Removing an item applies to the whole week.
   **Layers:** source days (read-only) → the item's **base week** on that label = its day rows
-  in the **Default Week** (Auto follows the source; On shows anyway; no row = not on) → a specific
+  in the **Core Menu** (Auto follows the source; On shows anyway; no row = not on) → a specific
   week's own rows, only when that week has its own schedule (a full copy, like its item list; it
   doesn't pick up later base changes). Bases are per label, not per product. Copy / paste /
   recurring copy the rows with their states; the first edit to a week without its own schedule
@@ -388,8 +388,8 @@ Edits on a label page are **pending changes** until applied; nothing is written 
 - **Products is product control + "schedule lite" (decided 2026-11-16).** The list is all
   products (some on this week's menu, some on a later one). The week picker after Filters
   (`ProductWeekPicker`) offers **This week** and **Next week** only, each noting whether it follows
-  the Default Week or has its own schedule. The first change to a week that follows the Default
-  Week gives it its own schedule, the same as on Smart Labels (never edits the Default Week).
+  the Core Menu or has its own schedule. The first change to a week that follows the Core
+  Menu gives it its own schedule, the same as on Smart Labels (never edits the Core Menu).
   Its last row, **Plan a later week**, opens Smart Labels → Schedule. Day and daypart are chosen
   in the label picker, for the picked week. Day strips, Usage, the Day filter, the label picker
   and labels opened from Products all use the picked week. The Day filter matches a product when the source
