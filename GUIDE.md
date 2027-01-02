@@ -248,7 +248,7 @@ the same layout. Change every app together.
   `text-gray-300 dark:text-gray-400`), then one trailing menu, the same in every app: the person's
   initials (`h-8 w-8 rounded-full bg-wand-magenta-500`, white) and a `ChevronDown`. It holds their
   name, Appearance, the app's own pages (OpHub: Site settings), Account and Sign out. The OpHub
-  playground has no sign-in, so it shows a gear there. The menu button is `h-9 w-9` everywhere.
+  playground has no sign-in, so it shows a made-up person there. The menu button is `h-9 w-9` everywhere.
   Hovers `hover:bg-white/10 dark:hover:bg-gray-900`. Admin's bar is slate, from its own colors.
 - **Side panel:** `w-80` from the left over a `bg-black/40` backdrop. Header row `h-16`: WAND mark
   + app name (`text-brand-navy dark:text-white`) + close `X`. Then the current location card
